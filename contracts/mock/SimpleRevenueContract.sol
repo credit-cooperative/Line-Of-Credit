@@ -2,7 +2,7 @@
 // Copyright: https://github.com/credit-cooperative/Line-Of-Credit/blob/master/COPYRIGHT.md
 
 pragma solidity ^0.8.16;
-import {Denominations} from "chainlink/Denominations.sol";
+ import {Denominations} from "../utils/Denominations.sol";
 import {IERC20} from "openzeppelin/token/ERC20/IERC20.sol";
 import {MutualConsent} from "../utils/MutualConsent.sol";
 

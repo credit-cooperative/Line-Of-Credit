@@ -3,7 +3,7 @@
 
  pragma solidity ^0.8.16;
 
-import {Denominations} from "chainlink/Denominations.sol";
+ import {Denominations} from "../utils/Denominations.sol";
 
 import {ERC20} from "openzeppelin/token/ERC20/ERC20.sol";
 import {IOracle} from "../interfaces/IOracle.sol";

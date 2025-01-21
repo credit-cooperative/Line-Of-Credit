@@ -2,7 +2,7 @@
  pragma solidity ^0.8.16;
 
 import "chainlink/interfaces/FeedRegistryInterface.sol";
-import {Denominations} from "chainlink/Denominations.sol";
+ import {Denominations} from "../../utils/Denominations.sol";
 
 import {LineLib} from "../../utils/LineLib.sol";
 import "../../interfaces/IOracle.sol";

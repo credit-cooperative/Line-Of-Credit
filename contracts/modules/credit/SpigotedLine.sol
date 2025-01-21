@@ -3,7 +3,7 @@
 
  pragma solidity ^0.8.16;
 
-import {Denominations} from "chainlink/Denominations.sol";
+ import {Denominations} from "../../utils/Denominations.sol";
 import {LineOfCredit} from "./LineOfCredit.sol";
 import {LineLib} from "../../utils/LineLib.sol";
 import {CreditLib} from "../../utils/CreditLib.sol";

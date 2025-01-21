@@ -10,7 +10,7 @@ import {SpigotLib} from "../utils/SpigotLib.sol";
 
 import {RevenueToken} from "../mock/RevenueToken.sol";
 import {SimpleRevenueContract} from "../mock/SimpleRevenueContract.sol";
-import {Denominations} from "chainlink/Denominations.sol";
+ import {Denominations} from "../utils/Denominations.sol";
 
 import {ISpigot} from "../interfaces/ISpigot.sol";
 

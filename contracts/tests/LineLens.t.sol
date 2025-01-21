@@ -4,7 +4,7 @@
  pragma solidity ^0.8.16;
 
 import "forge-std/Test.sol";
-import {Denominations} from "chainlink/Denominations.sol";
+ import {Denominations} from "../utils/Denominations.sol";
 import {IERC20} from "openzeppelin/token/ERC20/IERC20.sol";
 import {SafeERC20} from "openzeppelin/token/ERC20/utils/SafeERC20.sol";
 

@@ -3,8 +3,7 @@ source ../.env
 
 # ### DEPLOY REV CONTRACT ###
 
-SimpleRevenueContract=$(forge create --rpc-url $ARBITRUM_RPC_URL --constructor-args 0x06dae7Ba3958EF288adB0B9b3732eC204E48BC47 0xaf88d065e77c8cC2239327C5EDb3A432268e5831 \
- --private-key $ARBITRUM_PRIVATE_KEY --etherscan-api-key $ARBISCAN_API_KEY contracts/mock/SimpleRevenueContract.sol:SimpleRevenueContract --verify --json)
+SimpleRevenueContract=$(forge create --rpc-url $ARBITRUM_RPC_URL --constructor-args 0x97fCbc96ed23e4E9F0714008C8f137D57B4d6C97 0xaf88d065e77c8cC2239327C5EDb3A432268e5831 contracts/mock/SimpleRevenueContract.sol:SimpleRevenueContract --private-key $ARBITRUM_PRIVATE_KEY --etherscan-api-key $ARBISCAN_API_KEY  --verify --json)
 SimpleRevenueContractAddress=$(echo "$SimpleRevenueContract" | jq -r '.deployedTo')
 echo $SimpleRevenueContractAddress
 

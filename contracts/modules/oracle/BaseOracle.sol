@@ -3,7 +3,7 @@
  
 import "chainlink/interfaces/FeedRegistryInterface.sol";
 import "chainlink/shared/interfaces/AggregatorV3Interface.sol";
-import {Denominations} from "chainlink/Denominations.sol";
+ import {Denominations} from "../../utils/Denominations.sol";
 
 import {LineLib} from "../../utils/LineLib.sol";
 import "../../interfaces/IBaseOracle.sol";

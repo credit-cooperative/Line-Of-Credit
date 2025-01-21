@@ -8,7 +8,7 @@ import "forge-std/Test.sol";
 import "chainlink/interfaces/FeedRegistryInterface.sol";
 
 import {IERC20} from "openzeppelin/token/ERC20/IERC20.sol";
-import {Denominations} from "chainlink/Denominations.sol";
+ import {Denominations} from "../utils/Denominations.sol";
 import {IERC20} from "openzeppelin/token/ERC20/IERC20.sol";
 import {IOracle} from "../interfaces/IOracle.sol";
 import { PolygonOracle } from "../modules/oracle/PolygonOracle.sol";

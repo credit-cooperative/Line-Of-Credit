@@ -9,7 +9,7 @@ import {LineLib} from "../utils/LineLib.sol";
 import {SpigotLib} from "../utils/SpigotLib.sol";
 import {IERC20} from "openzeppelin/token/ERC20/IERC20.sol";
 
-import {Denominations} from "chainlink/Denominations.sol";
+import {Denominations} from "./Denominations.sol";
 
 library SpigotedLineLib {
     /// @notice - maximum revenue we want to be able to take from spigots if Line is in default

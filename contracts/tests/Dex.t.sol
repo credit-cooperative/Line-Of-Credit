@@ -7,7 +7,7 @@ import "forge-std/Test.sol";
 
 import {IERC20} from "openzeppelin/token/ERC20/IERC20.sol";
 
-import {Denominations} from "chainlink/Denominations.sol";
+ import {Denominations} from "../utils/Denominations.sol";
 import {ZeroEx} from "../mock/ZeroEx.sol";
 import {SimpleOracle} from "../mock/SimpleOracle.sol";
 import {Oracle} from "../modules/oracle/Oracle.sol";
