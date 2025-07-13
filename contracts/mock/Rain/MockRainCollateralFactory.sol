@@ -7,12 +7,15 @@ contract MockRainCollateralFactory is Ownable {
 
     address public controller;
 
+    event CollateralContractCreated(address indexed collateralAddress, string name, address indexed user);
+
     constructor(address initialOwner, address _controller) Ownable(initialOwner) {
         controller = _controller;
     }
 
-    function createCollateralContract(string calldata _name, address _user) external returns (address) {
+    function createCollateralContract(string calldata _name, address _user) external onlyOwner returns (address) {
         MockRainCollateral collateral = new MockRainCollateral(_user, address(this));
+        emit CollateralContractCreated(address(collateral), _name, _user);
         return address(collateral);
     }
 }
