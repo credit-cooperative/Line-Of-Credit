@@ -8,7 +8,7 @@ import {MockRainCollateral} from "../mock/Rain/MockRainCollateral.sol";
 contract DeployMockRainFactory is Script {
     function run() external {
         // Load constructor arguments from environment variables
-        address arg1 = 0xf44B95991CaDD73ed769454A03b3820997f00873;
+        address arg1 = 0xeD8b2448725E049159f95D1A66c1792A52196a24;
         
 
         // Load the private key from environment variables
@@ -20,7 +20,7 @@ contract DeployMockRainFactory is Script {
 
         // Deploy the Spigot contract with the provided constructor arguments
         MockRainCollateralFactory mockRainCollateralFactory = new MockRainCollateralFactory(arg1, arg1);
-        MockRainCollateral mockRainCollateral = new MockRainCollateral(arg1, address(mockRainCollateralFactory));
+        // MockRainCollateral mockRainCollateral = new MockRainCollateral(arg1, address(mockRainCollateralFactory));
 
         // Stop broadcasting transactions
         vm.stopBroadcast();
