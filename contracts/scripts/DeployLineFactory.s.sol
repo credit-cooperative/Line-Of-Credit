@@ -10,7 +10,7 @@ import {ModuleFactory} from "../modules/factories/ModuleFactory.sol";
 contract DeployLineFactory is Script {
 
     function run() external {
-        uint256 deployerPrivateKey = vm.envUint("LOCAL_PRIVATE_KEY");
+        uint256 deployerPrivateKey = vm.envUint("AVALANCHE_PRIVATE_KEY");
         vm.startBroadcast(deployerPrivateKey);
 
         // Deploy ModuleFactory first
